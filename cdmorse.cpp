@@ -35,7 +35,7 @@ string toMorse(string text) {
 
 int main() {
     string input;
-    cout << "Digite a frase a ser convertida para código Morse:\n> ";
+    cout << "Digite a frase a ser convertida para codigo Morse:\n> ";
     getline(cin, input);
 
     string morse = toMorse(input);
@@ -43,3 +43,4 @@ int main() {
 
     return 0;
 }
+
